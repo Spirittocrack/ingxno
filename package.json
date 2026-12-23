@@ -24,7 +24,7 @@
     "@types/qrcode": "^1.5.6",
     "framer-motion": "^14.3.1",
     "i18next": "^26.7.2",
-    "i18next-browser-languagedetector": "^8.0.2",
+    "i18next-browser-languagedetector": "^8.3.2",
     "qrcode": "^1.5.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
